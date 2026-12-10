@@ -4,7 +4,7 @@ A bookmarklet for [playdaily.org/krillion](https://playdaily.org/krillion) that 
 
 ## Install
 
-**[Open the install page](https://yourname.github.io/yourrepo/README.html)** and drag the **Krillion shared** button to your bookmarks bar.
+**[Open the install page](**[Open the install page](https://brncray.github.io/krillion/README.html)** and drag the **Krillion shared** button to your bookmarks bar.)** and drag the **Krillion shared** button to your bookmarks bar.
 
 ## Use
 
